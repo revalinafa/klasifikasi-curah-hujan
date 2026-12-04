@@ -1,0 +1,80 @@
+{
+  "peringkat_f1_macro": [
+    {
+      "algoritma": "Random Forest",
+      "f1_macro_mean": 52.41538450506553
+    },
+    {
+      "algoritma": "Logistic Regression",
+      "f1_macro_mean": 43.30585730508105
+    },
+    {
+      "algoritma": "Gaussian Naive Bayes",
+      "f1_macro_mean": 41.05181460563386
+    }
+  ],
+  "antar_algoritma": [
+    {
+      "algoritma_a": "Random Forest",
+      "algoritma_b": "Logistic Regression",
+      "mean_a_pct": 52.41538450506553,
+      "mean_b_pct": 43.30585730508105,
+      "selisih_poin": 9.109527199984484,
+      "statistic": 0.0,
+      "p_value": 0.001953125,
+      "signifikan": true
+    },
+    {
+      "algoritma_a": "Random Forest",
+      "algoritma_b": "Gaussian Naive Bayes",
+      "mean_a_pct": 52.41538450506553,
+      "mean_b_pct": 41.05181460563386,
+      "selisih_poin": 11.363569899431672,
+      "statistic": 0.0,
+      "p_value": 0.001953125,
+      "signifikan": true
+    },
+    {
+      "algoritma_a": "Logistic Regression",
+      "algoritma_b": "Gaussian Naive Bayes",
+      "mean_a_pct": 43.30585730508105,
+      "mean_b_pct": 41.05181460563386,
+      "selisih_poin": 2.254042699447188,
+      "statistic": 0.0,
+      "p_value": 0.001953125,
+      "signifikan": true
+    }
+  ],
+  "rf_antar_skema": [
+    {
+      "skema_utama": "SMOTE -> ADASYN",
+      "skema_pembanding": "Tanpa penyeimbang",
+      "mean_utama_pct": 52.41538450506553,
+      "mean_pembanding_pct": 48.49488839885183,
+      "selisih_poin": 3.920496106213699,
+      "statistic": 0.0,
+      "p_value": 0.001953125,
+      "signifikan": true
+    },
+    {
+      "skema_utama": "SMOTE -> ADASYN",
+      "skema_pembanding": "SMOTE saja",
+      "mean_utama_pct": 52.41538450506553,
+      "mean_pembanding_pct": 52.880040589008615,
+      "selisih_poin": -0.4646560839430774,
+      "statistic": 13.0,
+      "p_value": 0.16015625,
+      "signifikan": false
+    },
+    {
+      "skema_utama": "SMOTE -> ADASYN",
+      "skema_pembanding": "ADASYN saja",
+      "mean_utama_pct": 52.41538450506553,
+      "mean_pembanding_pct": 52.68855196507184,
+      "selisih_poin": -0.2731674600063094,
+      "statistic": 21.0,
+      "p_value": 0.556640625,
+      "signifikan": false
+    }
+  ]
+}

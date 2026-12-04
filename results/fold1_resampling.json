@@ -1,0 +1,28 @@
+{
+  "rasio_smote": 0.5,
+  "tahapan": [
+    {
+      "tahap": "Sebelum penyeimbangan",
+      "Cerah": 8184,
+      "Hujan Lebat": 1322,
+      "Hujan Ringan-Sedang": 9224,
+      "Total": 18730
+    },
+    {
+      "tahap": "Setelah SMOTE (r=0.5)",
+      "Cerah": 8184,
+      "Hujan Lebat": 4612,
+      "Hujan Ringan-Sedang": 9224,
+      "Total": 22020
+    },
+    {
+      "tahap": "Setelah SMOTE + ADASYN",
+      "Cerah": 8184,
+      "Hujan Lebat": 9007,
+      "Hujan Ringan-Sedang": 9224,
+      "Total": 26415
+    }
+  ],
+  "sintetis_smote": 3290,
+  "sintetis_adasyn": 4395
+}

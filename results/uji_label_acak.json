@@ -1,0 +1,35 @@
+{
+  "skema": "SMOTE -> ADASYN",
+  "f1_macro_rf_pct": 32.94639103361768,
+  "wajar": true,
+  "akurasi_tertinggi_semua_skema_pct": 67.73503326607646,
+  "detail_algoritma": [
+    {
+      "algoritma": "Random Forest",
+      "accuracy_mean_pct": 46.07446680339617,
+      "accuracy_std_pct": 0.9370769072788597,
+      "f1_macro_mean_pct": 32.94639103361768,
+      "f1_macro_std_pct": 0.8669985343241975,
+      "recall_lebat_mean_pct": 2.458740041283876,
+      "recall_lebat_std_pct": 1.0595030566112615
+    },
+    {
+      "algoritma": "Logistic Regression",
+      "accuracy_mean_pct": 22.217930768339507,
+      "accuracy_std_pct": 2.288657780090061,
+      "f1_macro_mean_pct": 18.096499385095978,
+      "f1_macro_std_pct": 1.3363508687905898,
+      "recall_lebat_mean_pct": 63.9085834868401,
+      "recall_lebat_std_pct": 6.287635936996628
+    },
+    {
+      "algoritma": "Gaussian Naive Bayes",
+      "accuracy_mean_pct": 23.44330549350719,
+      "accuracy_std_pct": 1.2734032054589532,
+      "f1_macro_mean_pct": 20.047259079781426,
+      "f1_macro_std_pct": 0.9303124098813245,
+      "recall_lebat_mean_pct": 62.141838659603685,
+      "recall_lebat_std_pct": 2.8168898247915797
+    }
+  ]
+}

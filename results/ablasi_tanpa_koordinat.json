@@ -1,0 +1,17 @@
+{
+  "fitur_digunakan": [
+    "T2_Celcius",
+    "RH2",
+    "V10",
+    "U10"
+  ],
+  "Accuracy_mean": 57.55331504426168,
+  "Accuracy_std": 0.7353005521849901,
+  "F1_macro_mean": 46.70964965722491,
+  "F1_macro_std": 0.9255622182371409,
+  "Recall_Lebat_mean": 22.262137731805048,
+  "Recall_Lebat_std": 2.5887832709307634,
+  "Presisi_Lebat_mean": 0.12960773422478813,
+  "Presisi_Lebat_std": 0.015206813508574293,
+  "Presisi_Lebat_pct_mean": 12.960773422478814
+}

@@ -1,0 +1,72 @@
+{
+  "judul": "Komparasi Algoritma Machine Learning untuk Klasifikasi Multikelas Curah Hujan Harian pada Data Luaran KAMAJAYA BRIN",
+  "total_baris": 20812,
+  "total_baris_mentah": 20812,
+  "jumlah_hari": 242,
+  "tanggal_mulai": "2026-08-31",
+  "tanggal_akhir": "2027-04-29",
+  "jumlah_piksel": 86,
+  "distribusi_kelas": [
+    {
+      "kelas": "Cerah",
+      "jumlah": 9094,
+      "persentase": 43.69594464731885
+    },
+    {
+      "kelas": "Hujan Ringan-Sedang",
+      "jumlah": 10249,
+      "persentase": 49.24562752258312
+    },
+    {
+      "kelas": "Hujan Lebat",
+      "jumlah": 1469,
+      "persentase": 7.05842783009802
+    }
+  ],
+  "kelas_urut_encoder": [
+    "Cerah",
+    "Hujan Lebat",
+    "Hujan Ringan-Sedang"
+  ],
+  "kelas_ordinal": [
+    "Cerah",
+    "Hujan Ringan-Sedang",
+    "Hujan Lebat"
+  ],
+  "idx_lebat": 1,
+  "baseline_kelas": "Hujan Ringan-Sedang",
+  "baseline_akurasi_pct": 49.24562752258312,
+  "fitur": [
+    "T2_Celcius",
+    "RH2",
+    "V10",
+    "U10",
+    "XLONG",
+    "XLAT"
+  ],
+  "nama_fitur": [
+    "Suhu (T2)",
+    "Kelembapan (RH2)",
+    "Angin Meridional (V10)",
+    "Angin Zonal (U10)",
+    "Bujur (XLONG)",
+    "Lintang (XLAT)"
+  ],
+  "seed": 42,
+  "k_folds": 10,
+  "rasio_smote": 0.5,
+  "skema_utama": "SMOTE -> ADASYN",
+  "daftar_skema": [
+    "Tanpa penyeimbang",
+    "SMOTE saja",
+    "ADASYN saja",
+    "SMOTE -> ADASYN"
+  ],
+  "sensitivitas_rasio": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "mode_cepat": false,
+  "waktu_komputasi_detik": 104.36
+}

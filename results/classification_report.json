@@ -1,0 +1,507 @@
+{
+  "Random Forest": {
+    "Cerah": {
+      "precision": 0.7357759159684882,
+      "recall": 0.6470200131955135,
+      "f1-score": 0.688549528991867,
+      "support": 9094.0
+    },
+    "Hujan Ringan-Sedang": {
+      "precision": 0.6483857442348009,
+      "recall": 0.7544150648843789,
+      "f1-score": 0.6973933435555155,
+      "support": 10249.0
+    },
+    "Hujan Lebat": {
+      "precision": 0.24831460674157305,
+      "recall": 0.1504424778761062,
+      "f1-score": 0.18736752861381942,
+      "support": 1469.0
+    },
+    "accuracy": 0.664856813376898,
+    "macro avg": {
+      "precision": 0.5441587556482874,
+      "recall": 0.5172925186519995,
+      "f1-score": 0.5244368003870673,
+      "support": 20812.0
+    },
+    "weighted avg": {
+      "precision": 0.6583329727937381,
+      "recall": 0.664856813376898,
+      "f1-score": 0.6575291511765433,
+      "support": 20812.0
+    }
+  },
+  "Logistic Regression": {
+    "Cerah": {
+      "precision": 0.6732073293896984,
+      "recall": 0.5130855509126897,
+      "f1-score": 0.5823400936037442,
+      "support": 9094.0
+    },
+    "Hujan Ringan-Sedang": {
+      "precision": 0.6201086956521739,
+      "recall": 0.4453117377305103,
+      "f1-score": 0.5183712874098473,
+      "support": 10249.0
+    },
+    "Hujan Lebat": {
+      "precision": 0.12160711547308695,
+      "recall": 0.5398230088495575,
+      "f1-score": 0.19849812265331665,
+      "support": 1469.0
+    },
+    "accuracy": 0.48159715548721893,
+    "macro avg": {
+      "precision": 0.4716410468383197,
+      "recall": 0.49940676583091914,
+      "f1-score": 0.433069834555636,
+      "support": 20812.0
+    },
+    "weighted avg": {
+      "precision": 0.6081242709897661,
+      "recall": 0.48159715548721893,
+      "f1-score": 0.5237450450736929,
+      "support": 20812.0
+    }
+  },
+  "Gaussian Naive Bayes": {
+    "Cerah": {
+      "precision": 0.668729692093455,
+      "recall": 0.47525841213987247,
+      "f1-score": 0.555634119688886,
+      "support": 9094.0
+    },
+    "Hujan Ringan-Sedang": {
+      "precision": 0.5978586723768736,
+      "recall": 0.4086252317299249,
+      "f1-score": 0.48545264866118004,
+      "support": 10249.0
+    },
+    "Hujan Lebat": {
+      "precision": 0.11437908496732026,
+      "recall": 0.5718175629680055,
+      "f1-score": 0.19062748212867356,
+      "support": 1469.0
+    },
+    "accuracy": 0.4492600422832981,
+    "macro avg": {
+      "precision": 0.460322483145883,
+      "recall": 0.4852337356126009,
+      "f1-score": 0.4105714168262465,
+      "support": 20812.0
+    },
+    "weighted avg": {
+      "precision": 0.5947003761726625,
+      "recall": 0.4492600422832981,
+      "f1-score": 0.49530908378945726,
+      "support": 20812.0
+    }
+  },
+  "by_skema": {
+    "Tanpa penyeimbang": {
+      "Random Forest": {
+        "Cerah": {
+          "precision": 0.7315828770532603,
+          "recall": 0.6464702001319551,
+          "f1-score": 0.6863981319322825,
+          "support": 9094.0
+        },
+        "Hujan Ringan-Sedang": {
+          "precision": 0.6472404782643123,
+          "recall": 0.7975412235340034,
+          "f1-score": 0.7145729521811347,
+          "support": 10249.0
+        },
+        "Hujan Lebat": {
+          "precision": 0.29931972789115646,
+          "recall": 0.029952348536419333,
+          "f1-score": 0.054455445544554455,
+          "support": 1469.0
+        },
+        "accuracy": 0.6773496059965405,
+        "macro avg": {
+          "precision": 0.5593810277362431,
+          "recall": 0.4913212574007926,
+          "f1-score": 0.4851421765526573,
+          "support": 20812.0
+        },
+        "weighted avg": {
+          "precision": 0.6595369510823271,
+          "recall": 0.6773496059965405,
+          "f1-score": 0.6556677805209291,
+          "support": 20812.0
+        }
+      },
+      "Logistic Regression": {
+        "Cerah": {
+          "precision": 0.6553984575835475,
+          "recall": 0.5606993622168462,
+          "f1-score": 0.6043617399549603,
+          "support": 9094.0
+        },
+        "Hujan Ringan-Sedang": {
+          "precision": 0.6065070595457336,
+          "recall": 0.7711971899697532,
+          "f1-score": 0.6790086336497573,
+          "support": 10249.0
+        },
+        "Hujan Lebat": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 1469.0
+        },
+        "accuracy": 0.6247837785892754,
+        "macro avg": {
+          "precision": 0.42063517237642706,
+          "recall": 0.4439655173955332,
+          "f1-score": 0.42779012453490584,
+          "support": 20812.0
+        },
+        "weighted avg": {
+          "precision": 0.5850607546871519,
+          "recall": 0.6247837785892754,
+          "f1-score": 0.5984636339336331,
+          "support": 20812.0
+        }
+      },
+      "Gaussian Naive Bayes": {
+        "Cerah": {
+          "precision": 0.6672,
+          "recall": 0.5043985045084671,
+          "f1-score": 0.5744880706368589,
+          "support": 9094.0
+        },
+        "Hujan Ringan-Sedang": {
+          "precision": 0.589637079142982,
+          "recall": 0.7894428724753635,
+          "f1-score": 0.675065704392808,
+          "support": 10249.0
+        },
+        "Hujan Lebat": {
+          "precision": 0.1813953488372093,
+          "recall": 0.02654867256637168,
+          "f1-score": 0.04631828978622328,
+          "support": 1469.0
+        },
+        "accuracy": 0.6110417067076687,
+        "macro avg": {
+          "precision": 0.4794108093267304,
+          "recall": 0.4401300165167341,
+          "f1-score": 0.43195735493863,
+          "support": 20812.0
+        },
+        "weighted avg": {
+          "precision": 0.594713482201532,
+          "recall": 0.6110417067076687,
+          "f1-score": 0.5867376747256124,
+          "support": 20812.0
+        }
+      }
+    },
+    "SMOTE saja": {
+      "Random Forest": {
+        "Cerah": {
+          "precision": 0.7391359272359778,
+          "recall": 0.6433912469760281,
+          "f1-score": 0.6879482657260435,
+          "support": 9094.0
+        },
+        "Hujan Ringan-Sedang": {
+          "precision": 0.6490453966907085,
+          "recall": 0.746316713825739,
+          "f1-score": 0.6942906417354997,
+          "support": 10249.0
+        },
+        "Hujan Lebat": {
+          "precision": 0.2376237623762376,
+          "recall": 0.179714091218516,
+          "f1-score": 0.20465116279069767,
+          "support": 1469.0
+        },
+        "accuracy": 0.6613492216029214,
+        "macro avg": {
+          "precision": 0.5419350287676413,
+          "recall": 0.5231406840067611,
+          "f1-score": 0.528963356750747,
+          "support": 20812.0
+        },
+        "weighted avg": {
+          "precision": 0.6593714059147485,
+          "recall": 0.6613492216029214,
+          "f1-score": 0.656958431376096,
+          "support": 20812.0
+        }
+      },
+      "Logistic Regression": {
+        "Cerah": {
+          "precision": 0.6727957144925438,
+          "recall": 0.5109962612711678,
+          "f1-score": 0.5808386975814012,
+          "support": 9094.0
+        },
+        "Hujan Ringan-Sedang": {
+          "precision": 0.617920436237452,
+          "recall": 0.4864864864864865,
+          "f1-score": 0.5443825745168687,
+          "support": 10249.0
+        },
+        "Hujan Lebat": {
+          "precision": 0.12679917751884853,
+          "recall": 0.5037440435670524,
+          "f1-score": 0.2026009582477755,
+          "support": 1469.0
+        },
+        "accuracy": 0.49841437632135305,
+        "macro avg": {
+          "precision": 0.4725051094162815,
+          "recall": 0.5004089304415689,
+          "f1-score": 0.4426074101153485,
+          "support": 20812.0
+        },
+        "weighted avg": {
+          "precision": 0.6072332678439375,
+          "recall": 0.49841437632135305,
+          "f1-score": 0.5361880131508087,
+          "support": 20812.0
+        }
+      },
+      "Gaussian Naive Bayes": {
+        "Cerah": {
+          "precision": 0.6686691312384473,
+          "recall": 0.47734770178139435,
+          "f1-score": 0.5570383677659438,
+          "support": 9094.0
+        },
+        "Hujan Ringan-Sedang": {
+          "precision": 0.5950993377483443,
+          "recall": 0.4383842326080593,
+          "f1-score": 0.5048598235855947,
+          "support": 10249.0
+        },
+        "Hujan Lebat": {
+          "precision": 0.11816838995568685,
+          "recall": 0.5445881552076243,
+          "f1-score": 0.19419832503944653,
+          "support": 1469.0
+        },
+        "accuracy": 0.4629060157601384,
+        "macro avg": {
+          "precision": 0.46064561964749284,
+          "recall": 0.48677336319902603,
+          "f1-score": 0.418698838796995,
+          "support": 20812.0
+        },
+        "weighted avg": {
+          "precision": 0.5935825272395793,
+          "recall": 0.4629060157601384,
+          "f1-score": 0.505731913697636,
+          "support": 20812.0
+        }
+      }
+    },
+    "ADASYN saja": {
+      "Random Forest": {
+        "Cerah": {
+          "precision": 0.7312929419113054,
+          "recall": 0.6437211348141632,
+          "f1-score": 0.6847184045850635,
+          "support": 9094.0
+        },
+        "Hujan Ringan-Sedang": {
+          "precision": 0.6466165413533834,
+          "recall": 0.7384135037564641,
+          "f1-score": 0.689472964970619,
+          "support": 10249.0
+        },
+        "Hujan Lebat": {
+          "precision": 0.2411604714415231,
+          "recall": 0.18107556160653507,
+          "f1-score": 0.20684292379471228,
+          "support": 1469.0
+        },
+        "accuracy": 0.6576974822217951,
+        "macro avg": {
+          "precision": 0.5396899849020708,
+          "recall": 0.5210700667257208,
+          "f1-score": 0.5270114311167983,
+          "support": 20812.0
+        },
+        "weighted avg": {
+          "precision": 0.6549978703930346,
+          "recall": 0.6576974822217951,
+          "f1-score": 0.6533293217535496,
+          "support": 20812.0
+        }
+      },
+      "Logistic Regression": {
+        "Cerah": {
+          "precision": 0.6709346991037132,
+          "recall": 0.5185836815482736,
+          "f1-score": 0.5850027910438504,
+          "support": 9094.0
+        },
+        "Hujan Ringan-Sedang": {
+          "precision": 0.6186589653440482,
+          "recall": 0.4807298273002244,
+          "f1-score": 0.5410421127765882,
+          "support": 10249.0
+        },
+        "Hujan Lebat": {
+          "precision": 0.1273414676061179,
+          "recall": 0.504424778761062,
+          "f1-score": 0.20334796926454446,
+          "support": 1469.0
+        },
+        "accuracy": 0.4989429175475687,
+        "macro avg": {
+          "precision": 0.4723117106846264,
+          "recall": 0.5012460958698534,
+          "f1-score": 0.44313095769499444,
+          "support": 20812.0
+        },
+        "weighted avg": {
+          "precision": 0.6068220500371759,
+          "recall": 0.4989429175475687,
+          "f1-score": 0.5364152490125718,
+          "support": 20812.0
+        }
+      },
+      "Gaussian Naive Bayes": {
+        "Cerah": {
+          "precision": 0.6679489152177258,
+          "recall": 0.47734770178139435,
+          "f1-score": 0.556788302443404,
+          "support": 9094.0
+        },
+        "Hujan Ringan-Sedang": {
+          "precision": 0.5939385435667182,
+          "recall": 0.41301590399063326,
+          "f1-score": 0.48722375690607733,
+          "support": 10249.0
+        },
+        "Hujan Lebat": {
+          "precision": 0.11480656832730309,
+          "recall": 0.5616065350578625,
+          "f1-score": 0.19064124783362218,
+          "support": 1469.0
+        },
+        "accuracy": 0.45161445320007687,
+        "macro avg": {
+          "precision": 0.45889800903724903,
+          "recall": 0.4839900469432967,
+          "f1-score": 0.4115511023943678,
+          "support": 20812.0
+        },
+        "weighted avg": {
+          "precision": 0.5924588899134202,
+          "recall": 0.45161445320007687,
+          "f1-score": 0.4966865798586534,
+          "support": 20812.0
+        }
+      }
+    },
+    "SMOTE -> ADASYN": {
+      "Random Forest": {
+        "Cerah": {
+          "precision": 0.7357759159684882,
+          "recall": 0.6470200131955135,
+          "f1-score": 0.688549528991867,
+          "support": 9094.0
+        },
+        "Hujan Ringan-Sedang": {
+          "precision": 0.6483857442348009,
+          "recall": 0.7544150648843789,
+          "f1-score": 0.6973933435555155,
+          "support": 10249.0
+        },
+        "Hujan Lebat": {
+          "precision": 0.24831460674157305,
+          "recall": 0.1504424778761062,
+          "f1-score": 0.18736752861381942,
+          "support": 1469.0
+        },
+        "accuracy": 0.664856813376898,
+        "macro avg": {
+          "precision": 0.5441587556482874,
+          "recall": 0.5172925186519995,
+          "f1-score": 0.5244368003870673,
+          "support": 20812.0
+        },
+        "weighted avg": {
+          "precision": 0.6583329727937381,
+          "recall": 0.664856813376898,
+          "f1-score": 0.6575291511765433,
+          "support": 20812.0
+        }
+      },
+      "Logistic Regression": {
+        "Cerah": {
+          "precision": 0.6732073293896984,
+          "recall": 0.5130855509126897,
+          "f1-score": 0.5823400936037442,
+          "support": 9094.0
+        },
+        "Hujan Ringan-Sedang": {
+          "precision": 0.6201086956521739,
+          "recall": 0.4453117377305103,
+          "f1-score": 0.5183712874098473,
+          "support": 10249.0
+        },
+        "Hujan Lebat": {
+          "precision": 0.12160711547308695,
+          "recall": 0.5398230088495575,
+          "f1-score": 0.19849812265331665,
+          "support": 1469.0
+        },
+        "accuracy": 0.48159715548721893,
+        "macro avg": {
+          "precision": 0.4716410468383197,
+          "recall": 0.49940676583091914,
+          "f1-score": 0.433069834555636,
+          "support": 20812.0
+        },
+        "weighted avg": {
+          "precision": 0.6081242709897661,
+          "recall": 0.48159715548721893,
+          "f1-score": 0.5237450450736929,
+          "support": 20812.0
+        }
+      },
+      "Gaussian Naive Bayes": {
+        "Cerah": {
+          "precision": 0.668729692093455,
+          "recall": 0.47525841213987247,
+          "f1-score": 0.555634119688886,
+          "support": 9094.0
+        },
+        "Hujan Ringan-Sedang": {
+          "precision": 0.5978586723768736,
+          "recall": 0.4086252317299249,
+          "f1-score": 0.48545264866118004,
+          "support": 10249.0
+        },
+        "Hujan Lebat": {
+          "precision": 0.11437908496732026,
+          "recall": 0.5718175629680055,
+          "f1-score": 0.19062748212867356,
+          "support": 1469.0
+        },
+        "accuracy": 0.4492600422832981,
+        "macro avg": {
+          "precision": 0.460322483145883,
+          "recall": 0.4852337356126009,
+          "f1-score": 0.4105714168262465,
+          "support": 20812.0
+        },
+        "weighted avg": {
+          "precision": 0.5947003761726625,
+          "recall": 0.4492600422832981,
+          "f1-score": 0.49530908378945726,
+          "support": 20812.0
+        }
+      }
+    }
+  }
+}
